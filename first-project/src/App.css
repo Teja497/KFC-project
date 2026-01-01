@@ -1,0 +1,116 @@
+.navbar img{
+  width: 70px;
+  margin-left: 70px;
+
+
+}
+body{
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  font-weight: 600;
+  border-bottom: 2px solid rgb(196,21,21);
+
+}
+ul{
+  display: flex;
+  list-style: none;
+}
+ul li{
+  margin-right: 50px;
+  cursor: pointer;
+
+}
+.login{
+  margin-right: 70px;
+  border: 0;
+  padding: 10px 25px;
+  cursor: pointer;
+  border-radius: 30px;
+  color:rgb(255, 255, 255);
+  background-color: rgb(196,21,21);
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+.login:hover{
+
+  background-color: transparent;
+  color: rgb(196,21,21);
+  border: 1px solid rgb(196,21,21);
+  
+
+
+}
+ul a{
+  color: black;
+  text-decoration: none;
+}
+ul li:hover{
+  font-size: larger;
+}
+.hero{
+  display: flex;
+align-items: center
+
+}
+.left{
+margin-left: 100px;
+margin-bottom: 70px;
+}
+
+.title{
+  font-size: 70px;
+  color: black;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-top: 50px;
+}
+.left p{
+font-size: 20px;
+font-weight: 500;
+margin-bottom: 30px;
+}
+.social{
+margin-top: 20px;
+margin-left: 5px;
+
+}
+.social-1{
+  font-size: 19px;
+  font-weight: 700;
+}
+.social-icons{
+  display: flex;
+align-items: center;
+margin-top: 5px;
+display: flex;
+gap: 20px;
+
+}
+.social-icons img{
+  display: flex;
+  justify-content: space-between;
+  width: 40px;
+  margin-top: 20px;
+  gap: 50px;
+  cursor: pointer;
+}
+
+.right img{
+  width: 700px;
+
+}
+.right{
+  margin-top: 50px;
+}
+
+.social-icons img:hover {
+  transform: scale(2); 
+  opacity: 0.8;
+}
+
